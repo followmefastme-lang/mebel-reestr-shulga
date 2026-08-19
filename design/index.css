@@ -1,0 +1,29 @@
+/* Главная-реестр */
+.stats{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px}
+.stats div b{display:block;font-size:24px} .stats div span{font-size:13px;opacity:.8}
+section.block{padding:52px 0} section.block.alt{background:var(--bg2)}
+section.block h2{font-size:26px;margin:0 0 6px} section.block .lead{color:var(--muted);margin:0 0 20px}
+.info{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.info div{background:var(--card);border:1px solid var(--line);border-radius:var(--r-info);padding:16px 18px;font-size:14.5px}
+.info div b{display:block;font-size:16px;margin-bottom:4px}
+.controls{display:flex;flex-direction:column;gap:12px;margin-bottom:18px}
+.search{width:100%;font:inherit;padding:12px 16px;border:1px solid var(--line);border-radius:var(--r-note);background:var(--card)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13.5px}
+.row .lbl{color:var(--muted);margin-right:4px}
+.f{border:1px solid var(--line);background:var(--card);border-radius:var(--r-pill);padding:5px 12px;cursor:pointer;font:inherit;font-size:13px}
+.f.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+select.sort{font:inherit;font-size:13px;padding:5px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card)}
+.count{margin-left:auto;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:18px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow);overflow:hidden;transition:transform .15s,box-shadow .15s;border-top:4px solid var(--na)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--shadow-h)}
+.card.g{border-top-color:var(--green)} .card.a{border-top-color:var(--amber)} .card.r{border-top-color:var(--red)}
+.card .body{padding:16px 18px 10px}
+.card h3{margin:0;font-size:17px;display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.card .brand{font-size:12.5px;color:var(--muted);margin:4px 0 8px}
+.card .facts{font-size:13.5px;line-height:1.5}
+.card .tags{margin-top:8px}
+.card .verdict{margin:0;border-radius:0;border-left:0;background:var(--zebra);font-size:13.5px;padding:12px 18px}
+.card .foot{display:flex;justify-content:space-between;padding:10px 18px;font-size:13px;color:var(--muted);border-top:1px solid var(--line)}
+.card .foot .open{color:var(--accent-d);font-weight:600}
+.empty{padding:40px;text-align:center;color:var(--muted);background:var(--card);border-radius:var(--r-card)}
